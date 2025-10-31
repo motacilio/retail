@@ -1,0 +1,8 @@
+--java_out=C:\Users\Marcos\Desktop\PROGRAM\JAVA\RETAIL\retail\target\generated-sources\protobuf
+--plugin=protoc-gen-f8dd7393ed9fa24cfdd7a61d32a9e6b52a2635=C:\Users\Marcos\.m2\repository\io\grpc\protoc-gen-grpc-java\1.76.0\protoc-gen-grpc-java-1.76.0-windows-x86_64.exe
+--f8dd7393ed9fa24cfdd7a61d32a9e6b52a2635_out=C:\Users\Marcos\Desktop\PROGRAM\JAVA\RETAIL\retail\target\generated-sources\protobuf
+--f8dd7393ed9fa24cfdd7a61d32a9e6b52a2635_opt=@generated=omit
+C:\Users\Marcos\Desktop\PROGRAM\JAVA\RETAIL\retail\src\main\proto\ProductInfo.proto
+--proto_path=C:\Users\Marcos\Desktop\PROGRAM\JAVA\RETAIL\retail\src\main\proto
+--proto_path=C:\Users\Marcos\Desktop\PROGRAM\JAVA\RETAIL\retail\target\protobuf-maven-plugin\generate\generate\archives\grpc-services-1.76.0-663ffe9df674489bd7a34141e6b285d5f11616f0
+--proto_path=C:\Users\Marcos\Desktop\PROGRAM\JAVA\RETAIL\retail\target\protobuf-maven-plugin\generate\generate\archives\protobuf-java-4.32.1-113d819febfc6f767a87d6b83d20eb6b5a82ed
