@@ -18,6 +18,6 @@
       "file:///C:/Users/Marcos/Desktop/PROGRAM/JAVA/RETAIL/retail/target/protobuf-maven-plugin/generate/generate/archives/grpc-services-1.76.0-663ffe9df674489bd7a34141e6b285d5f11616f0/grpc/reflection/v1alpha/reflection.proto": "c598842594ad9c7782db21231c9ff89f68ae3fbc84ac4e588a0d21f174083137223cb1b1cf6004820cab1bf3e685c87d988801df0b3c8994210bd655215",
       "file:///C:/Users/Marcos/Desktop/PROGRAM/JAVA/RETAIL/retail/target/protobuf-maven-plugin/generate/generate/archives/protobuf-java-4.32.1-113d819febfc6f767a87d6b83d20eb6b5a82ed/google/protobuf/source_context.proto": "bbbf7b13ed229be7350f29872bc13dd274a4fbfc49c4261ba1ea21b9061eb2aecb26cca7ce2d997a0c047185230d1421927f0188b5d8a73a7caac18612e37"
     },
-    "proto_sources": {"file:///C:/Users/Marcos/Desktop/PROGRAM/JAVA/RETAIL/retail/src/main/proto/ProductInfo.proto": "d24ecd4053e7914052caa6e8cbbc4aa538218a56ee14c29c74378544cab29a645369f33fd0d9a251e14b5e59c25cf46983411ef1fb2bfc431df952afa726"},
+    "proto_sources": {"file:///C:/Users/Marcos/Desktop/PROGRAM/JAVA/RETAIL/retail/src/main/proto/ProductInfo.proto": "c0f0686ccf3888cc39dd1e1749e3ac1576a28d6a923fc151de4e7f199dddcf3ee54b64d98fad091f96a4fdf90d1337a461c2cdf81bae51c979f22401734b0"},
     "descriptor_files": {}
   }

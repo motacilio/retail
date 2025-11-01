@@ -65,6 +65,12 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
      */
     com.google.protobuf.ByteString
         getDescriptionBytes();
+
+    /**
+     * <code>float price = 4;</code>
+     * @return The price.
+     */
+    float getPrice();
   }
   /**
    * Protobuf type {@code ecommerce.Product}
@@ -223,6 +229,17 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
+    public static final int PRICE_FIELD_NUMBER = 4;
+    private float price_ = 0F;
+    /**
+     * <code>float price = 4;</code>
+     * @return The price.
+     */
+    @java.lang.Override
+    public float getPrice() {
+      return price_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -246,6 +263,9 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(description_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 3, description_);
       }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        output.writeFloat(4, price_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -263,6 +283,10 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(description_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(3, description_);
+      }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, price_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -285,6 +309,9 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
           .equals(other.getName())) return false;
       if (!getDescription()
           .equals(other.getDescription())) return false;
+      if (java.lang.Float.floatToIntBits(getPrice())
+          != java.lang.Float.floatToIntBits(
+              other.getPrice())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -302,6 +329,9 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + DESCRIPTION_FIELD_NUMBER;
       hash = (53 * hash) + getDescription().hashCode();
+      hash = (37 * hash) + PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPrice());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -436,6 +466,7 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
         id_ = "";
         name_ = "";
         description_ = "";
+        price_ = 0F;
         return this;
       }
 
@@ -478,6 +509,9 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.description_ = description_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.price_ = price_;
+        }
       }
 
       @java.lang.Override
@@ -506,6 +540,9 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
           description_ = other.description_;
           bitField0_ |= 0x00000004;
           onChanged();
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getPrice()) != 0) {
+          setPrice(other.getPrice());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -548,6 +585,11 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 37: {
+                price_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 37
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -777,6 +819,38 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
         checkByteStringIsUtf8(value);
         description_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private float price_ ;
+      /**
+       * <code>float price = 4;</code>
+       * @return The price.
+       */
+      @java.lang.Override
+      public float getPrice() {
+        return price_;
+      }
+      /**
+       * <code>float price = 4;</code>
+       * @param value The price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrice(float value) {
+
+        price_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float price = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrice() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        price_ = 0F;
         onChanged();
         return this;
       }
@@ -1361,13 +1435,13 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021ProductInfo.proto\022\tecommerce\"8\n\007Produc" +
+      "\n\021ProductInfo.proto\022\tecommerce\"G\n\007Produc" +
       "t\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\023\n\013descripti" +
-      "on\030\003 \001(\t\"\032\n\tProductId\022\r\n\005value\030\001 \001(\t2}\n\013" +
-      "ProductInfo\0226\n\naddProduct\022\022.ecommerce.Pr" +
-      "oduct\032\024.ecommerce.ProductId\0226\n\ngetProdut" +
-      "o\022\024.ecommerce.ProductId\032\022.ecommerce.Prod" +
-      "uctb\006proto3"
+      "on\030\003 \001(\t\022\r\n\005price\030\004 \001(\002\"\032\n\tProductId\022\r\n\005" +
+      "value\030\001 \001(\t2}\n\013ProductInfo\0226\n\naddProduct" +
+      "\022\022.ecommerce.Product\032\024.ecommerce.Product" +
+      "Id\0226\n\ngetProduto\022\024.ecommerce.ProductId\032\022" +
+      ".ecommerce.Productb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1378,7 +1452,7 @@ public final class ProductInfoOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_ecommerce_Product_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ecommerce_Product_descriptor,
-        new java.lang.String[] { "Id", "Name", "Description", });
+        new java.lang.String[] { "Id", "Name", "Description", "Price", });
     internal_static_ecommerce_ProductId_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_ecommerce_ProductId_fieldAccessorTable = new

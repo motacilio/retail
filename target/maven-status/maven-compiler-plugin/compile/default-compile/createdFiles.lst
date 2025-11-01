@@ -14,7 +14,6 @@ ecommerce\ProductInfoGrpc$ProductInfoFileDescriptorSupplier.class
 ecommerce\ProductInfoOuterClass$Product$Builder.class
 ecommerce\ProductInfoOuterClass.class
 ecommerce\ProductInfoGrpc$1.class
-com\retail\App.class
 ecommerce\ProductInfoOuterClass$Product$1.class
 ecommerce\ProductInfoOuterClass$ProductIdOrBuilder.class
 ecommerce\ProductInfoGrpc.class
